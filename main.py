@@ -2,7 +2,7 @@ import sys
 
 
 def main():
-    pass
+    print_hello()
 
 def print_hello():
     print("hello, world")
