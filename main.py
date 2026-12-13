@@ -16,11 +16,5 @@ def main():
     print(person1)
 
 
-
-def print_hello():
-    print("hello, world!")
-
-
-
 if __name__ == "__main__":
     main()
