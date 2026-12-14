@@ -8,6 +8,9 @@ class Person:
 
     def talk(self) -> None:
         print(f"Hello! My name is {self.name} and I'm {self.age} years old.")
+    
+    def wave(self):
+        print(f"{self.name} is waving!")
 
 
 def main():
@@ -15,6 +18,7 @@ def main():
     age: int = input("Age: ")
     person1 = Person(name, age)
     person1.talk()
+    person1.wave()
 
 
 if __name__ == "__main__":
