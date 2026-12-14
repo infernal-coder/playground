@@ -6,6 +6,7 @@ class Person:
     def __str__(self):
         return f"{self.name}, {self.age} years old"
 
+
 def main():
     name: str = input("Name: ")
     age: int = input("Age: ")
