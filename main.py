@@ -3,15 +3,18 @@ class Person:
         self.name = name
         self.age = age
 
-    def __str__(self):
+    def __str__(self) -> str:
         return f"{self.name}, {self.age} years old"
+
+    def talk(self) -> None:
+        print(f"Hello! My name is {self.name} and I'm {self.age} years old.")
 
 
 def main():
     name: str = input("Name: ")
     age: int = input("Age: ")
     person1 = Person(name, age)
-    print(person1)
+    person1.talk()
 
 
 if __name__ == "__main__":
