@@ -15,8 +15,31 @@ class SequenceIterator:
             raise StopIteration
 
 
+class SquareIterator:
+    def __init__(self, sequence):
+        self._sequence = sequence
+        self._index = 0
+
+    def __iter__(self):
+        return self
+
+    def __next__(self):
+        if self._index < len(self._sequence):
+            item = self._sequence[self._index] ** 2
+            self._index += 1
+            return item
+        else:
+            raise StopIteration
+
+
 def main():
-    pass
+    print("-> Sequence Iterator")
+    for item in SequenceIterator([1,2,3,4]):
+        print(item)
+
+    print("-> Square Iterator")
+    for item in SquareIterator([1,2,3,4,5]):
+        print(item)
 
 
 if __name__ == "__main__":
