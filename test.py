@@ -1,16 +1,15 @@
 class SequenceIterator:
-    def __init__(self: SequenceIterator, sequence: str):
+    def __init__(self, sequence):
         self._sequence = sequence
         self._index = 0
-        self._length = len(self._sequence)
 
-    def __iter__(self) -> SequenceIterator:
+    def __iter__(self):
         return self
 
     def __next__(self):
-        if self._index < self._length:
+        if self._index < len(self._sequence):
             item = self._sequence[self._index]
-            self._index = self._index + 1
+            self._index += 1
             return item
         else:
             raise StopIteration
