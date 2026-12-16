@@ -8,7 +8,7 @@ class Person:
 
     def talk(self) -> None:
         print(f"Hello! My name is {self.name} and I'm {self.age} years old.")
-    
+
     def wave(self):
         print(f"{self.name} is waving!")
 
