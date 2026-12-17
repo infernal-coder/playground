@@ -21,5 +21,21 @@ def infinite_sequence():
         yield num
         num += 1
 
+
+def is_palindrome(num: int) -> bool | int:
+    if num // 10 == 0:
+        return False
+    temp = num
+    reversed_num = 0
+
+    while temp != 0:
+        reversed_num = (reversed_num * 10) + (temp % 10)
+        temp //= 10
+
+    if num == reversed_num:
+        return num
+    else:
+        return False
+
 if __name__ == "__main__":
     main()
