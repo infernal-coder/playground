@@ -1,0 +1,11 @@
+order_id,customer,product,size,amount
+1001,Ana,latte,medium,3.50
+1002,Ben,cold brew,small,4.50
+1003,Chloe,espresso,small,2.50
+1004,Dev,latte,large,4.25
+1005,Eli,cold brew,large,5.00
+1006,Fay,mocha,medium,4.75
+1007,Gus,latte,small,4.00
+1008,Hana,espresso,small,3.00
+1009,Ivo,cold brew,medium,6.25
+1010,Jo,latte,large,5.75
